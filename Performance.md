@@ -1,0 +1,17 @@
+# Performance and memory
+
+Read only required axis values and Reuse unchanged hardware display images default on and are saved. Axis demand follows active pages, F-35 halves, controls and warnings, and updates after layout, page or editor changes. Shared values are read once per game frame; our own control writes invalidate their cache. Other engine, fuel and sensor data is not yet fully demand-driven. Unchanged simple control/LED images can skip repainting.
+
+Under Settings / Performance, choose MFD resolution, refresh rate, panels per game frame and a time budget. Economy, Balanced and Custom profiles group these options. Panel work is distributed;1–4 draws per game frame are configurable. A budget cannot interrupt an already-running native request or raster draw.
+
+Cameras default to globally off. Own EO resolution and refresh caps are separate; radar/RWR detail and calculated gun/rocket cues can be disabled. Disabled features stop their own work when no other active consumer requires it. Mi8 owns borrowed feeds: our global camera switch does not terminate its foreign camera work.
+
+Freeze displays outside cockpit defaults on and can be disabled. Recognized third-person modes retain the last image while new raster drawing, uploads and presentation-only HUD projection work pause. Own EO cameras pause; borrowed video gets one owned still-image copy. Cockpit return immediately schedules fresh data and images. Editor, hangar and unknown camera modes stay live. Warnings, warning outputs, navigation and functional inputs remain active. Presentation-only telemetry can also pause with PauseUnused when no functional warning or hardware consumer needs it. Explicit warning widgets retain evaluation; needed warning telemetry runs at least at 12 Hz independently of MFD drawing caps.
+
+0.4.0 uses stable inventory/module indices, reused layouts, value-based presentation checks and a continuous raster projection for native HUD fonts. Native labels still use loaded Unity fonts. Capture no longer silently stops at a global 100,000 triangle limit. Decorative colliders are reduced while an existing housing collider remains for native part selection. Its in-game behavior still needs verification.
+
+Diagnostics write PERFORMANCE, PERFORMANCE CONTEXT, PERFORMANCE STAGES, PERFORMANCE PRESENTATION, PERFORMANCE TELEMETRY and recorded slow updates as PERFORMANCE HITCH to the normal MelonLoader log: MelonLoader/Latest.log and archived loader logs in the game directory. Avg/peak describe measured sections; KB/sample reports allocations per sample. Sections may overlap, so do not add them into a total. GC counters describe the whole process, including the game and other mods. Include display count, editor/hangar state, camera options and measurement duration; identify pauses, loading and resets separately.
+
+Offline checks establish no guaranteed FPS gain, confirmed minimum hardware or complete removal of frame skipping. CPU raster work, texture upload, GPU cameras, simulation and other mods have different costs. Compare the same aircraft, view, settings and elapsed time with real frame-time measurements. Orphan displays are only removed after a grace period with confirmed stable hangar inventory; manual screens and configurations affected by flight damage remain preserved.
+
+The public release exposes no internal diagnostic/comparison switches and starts no detailed diagnostic files or additional Unity profiler recordings. Ordinary MelonLoader messages remain available.

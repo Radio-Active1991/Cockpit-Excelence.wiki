@@ -1,0 +1,11 @@
+# Colors & fonts
+
+Depending on the widget, edit colors, font size, labels, units, background, borders and scales separately. Auto fit adjusts supported text to the available space. Drawing widgets provide basic shapes, lines and custom outlines.
+
+Built-in fonts include Pixel, Condensed, Bold, seven-segment and fourteen-segment. The fourteen-segment lettering was created for this mod and is also available for HUD and hardware text.
+
+Use loaded game font / Use in-game font selects an available loaded Unity font for supported elements. TMP entries are hidden from this picker. An enabled game font overrides the built-in font choice; disable it to use segment lettering.
+
+Displays → PART APPEARANCE offers part-dependent screw visibility, housing color, switch/knob heads, label plates, plastic, engraving and material settings. Change physical size and placement with Flyout's hangar tools. Existing housings retain their modeled key positions.
+
+New part configurations hide mounting screws by default. Explicitly saved visibility choices are preserved. Paint the mechanical counter’s native housing in the hangar like the rest of the part; its optional cockpit-editor housing color override takes precedence. Its screws sit against the case. UFC/MFD and mini LED screen surrounds are flat against the housing. Sunshades and controls retain their individual shapes.
