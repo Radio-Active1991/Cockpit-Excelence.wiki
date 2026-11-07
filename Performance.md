@@ -2,7 +2,35 @@
 
 Read only required axis values and Reuse unchanged hardware display images default on and are saved. Axis demand follows active pages, F-35 halves, controls and warnings, and updates after layout, page or editor changes. Shared values are read once per game frame; our own control writes invalidate their cache. Other engine, fuel and sensor data is not yet fully demand-driven. Unchanged simple control/LED images can skip repainting.
 
-Under Settings / Performance, choose MFD resolution, refresh rate, panels per game frame and a time budget. Economy, Balanced and Custom profiles group these options. Panel work is distributed;1–4 draws per game frame are configurable. A budget cannot interrupt an already-running native request or raster draw.
+## Display resolution and refresh rate
+
+Open the cockpit editor, select **Settings** (**Einstellungen**) at the top, then scroll down to **Performance settings (all aircraft)** (**Leistungseinstellungen (alle Flugzeuge)**).
+
+| Setting | What it controls |
+| --- | --- |
+| **Maximum display dimension (pixels)** / **Maximale Displaydimension (Pixel)** | Global display-image resolution limit: **256, 512 or 768 pixels** on the longest edge. The display's aspect ratio is retained; this is a ceiling, so a smaller base image is not enlarged. |
+| **Maximum display updates per second** / **Maximale Displayaktualisierungen pro Sekunde** | Global refresh-rate ceiling: **2–30 updates per second (Hz)**. A higher requested rate under Displays cannot exceed this limit. |
+| **Maximum displays painted per game frame** | Distributes drawing work across game frames; choose **1–4** displays per frame. |
+| **Display work budget (ms, checked between displays)** | Limits how much display work is started in one game frame. A budget cannot interrupt an already-running native request or raster draw. |
+
+These performance settings apply across aircraft and are saved automatically. Economy, Balanced and Custom profiles group these options. Lower resolution reduces image detail and drawing/upload work; a lower refresh rate makes the displayed values update less frequently. Display-image resolution is separate from the editor window or page-preview size.
+
+## Requested rate under Displays and the global ceiling
+
+In the editor, open **Displays**, select a display on the left and find **Display updates / second** (**Anzeigeaktualisierungen / Sekunde**), below the radar-scale options. Set the requested rate between **2 and 30 Hz**, then **Save** the cockpit layout.
+
+**Scope in public 0.4.1 and internal 0.4.2 builds through internal.3:** although this field appears in the selected display's settings, it currently stores one shared rate for **all displays in that aircraft's cockpit layout**. It is not yet an independent per-display setting.
+
+The scheduled rate is capped by the lower of the aircraft's requested rate and the global Settings limit. For example:
+
+| Requested under Displays | Maximum in Settings | Scheduled ceiling |
+| --- | --- | --- |
+| 20 Hz | 6 Hz | 6 Hz |
+| 4 Hz | 12 Hz | 4 Hz |
+
+The actual drawing rate can be lower because of game FPS, the per-frame display count, time budget, visibility or unchanged-image reuse. This is a display-update limit, not the monitor refresh rate or the game's FPS limit. Own EO cameras have separate limits; see below.
+
+## Other performance options and diagnostics
 
 Cameras default to globally off. Own EO resolution and refresh caps are separate; radar/RWR detail and calculated gun/rocket cues can be disabled. Disabled features stop their own work when no other active consumer requires it. Mi8 owns borrowed feeds: our global camera switch does not terminate its foreign camera work.
 

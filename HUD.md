@@ -6,7 +6,17 @@ Horizon and HUD widgets provide attitude, heading, speed/altitude and optional f
 
 HUD Glass Only is a single combiner pane for custom-built supports. Other HUDs include a housing and controls. Mounting rotations of 0°, 90°, 180° and 270° support wall/ceiling layouts. Set the remaining position, tilt and physical size in the hangar.
 
-Default vertical HUD FoV is 40°. FoV, lettering size, symbol size, stroke thickness and color affect readability. Optical HUD symbols use continuous geometry. Glass tint/opacity are independent from symbol dimming.
+## Adjusting HUD FoV
+
+1. Open the cockpit editor and select the HUD in the display list on the left.
+2. Open **Pages**, choose the HUD's page and click its **HUD widget** in the preview. For a Horizon widget, choose a HUD attitude style to expose the HUD options.
+3. Scroll down in the widget properties on the right to **HUD SYMBOLOGY** (**HUD-SYMBOLIK**).
+4. Adjust **HUD vertical scale (deg)** (**Vertikaler HUD-Winkel (Grad)**). The range is **5–100°**; it sets the vertical angular field represented by the HUD. Many HUDs start at 40°, while some aircraft styles use a different default.
+5. Click **Save** to keep the selected FoV in the cockpit layout and check the result from the pilot's cockpit viewpoint.
+
+This adjusts the HUD symbology's angular scale. It does not change Flyout's camera FoV or the physical glass tilt. The glass position, tilt and size are adjusted with Flyout's part tools in the hangar; symbols outside the physical glass remain clipped. For reflector/gyro-sight widgets, the corresponding control is **Optical vertical FOV (degrees)**.
+
+FoV, lettering size, symbol size, stroke thickness and color affect readability. Optical HUD symbols use continuous geometry. Glass tint/opacity are independent from symbol dimming.
 
 Show built-in HUD knobs hides the built-in controls and their click areas. Bind external controls through axes; see Buttons & axes. Configure the attitude style and desired readouts in the widget; the Hornet HUD does not require an additional AOA indexer.
 
