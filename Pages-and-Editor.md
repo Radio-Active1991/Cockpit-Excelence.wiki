@@ -10,6 +10,4 @@ Undo/Redo covers cockpit-editor layout edits; it does not reverse aircraft comma
 
 Displays contains allowed/blocked pages, fixed pages, brightness, radar scale, hardware and knob bindings. Appearance contains display colors and title/button fonts. Housing options are under Displays → PART APPEARANCE. Settings contains global editor preferences.
 
-**Display updates / second** is also under **Displays**, below the radar-scale options. In public 0.4.1 and internal builds through 0.4.2-internal.3 it sets one shared requested rate for the aircraft, rather than a separate rate for the selected display. The global maximum under **Settings → Performance settings (all aircraft)** still applies. That Settings section also contains the display resolution limit; see [Performance and memory](Performance#display-resolution-and-refresh-rate).
-
-To change the HUD's field of view, select its widget under **Pages**, then use **HUD SYMBOLOGY → HUD vertical scale (deg)** in the properties on the right. See [Adjusting HUD FoV](HUD#adjusting-hud-fov) for the full steps.
+See [Performance](Performance) for image resolution and refresh limits, [HUD](HUD#adjusting-hud-fov) for angular scale, and [External mod content](Mod-Integration-and-SDK#for-players-selecting-a-source) for SDK-supplied pages.

@@ -1,4 +1,4 @@
-# Cockpit Excelence 0.4.1 — Installation / Installation
+# Cockpit Excelence 0.4.2 — Installation / Installation
 
 ## English
 
@@ -47,3 +47,5 @@ Kameras/FLIR/Mi8-Video bleiben WIP; es gibt keine zugesicherte FPS-Steigerung.
 Zum Rückwechsel DLL und passende Teile bei geschlossenem Spiel zurückspielen.
 
 Created with development assistance from OpenAI ChatGPT / Codex.
+
+The optional **SDK.zip** is for developers; it is not required to play. Do not install its reference DLL as a second host copy. Use the Runtime.zip for the game and Source.zip for the complete corresponding source.

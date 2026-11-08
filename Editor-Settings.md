@@ -10,10 +10,4 @@ Settings at the top of the editor applies to all aircraft. Part/widget appearanc
 
 Restore default editor settings resets these preferences, not the aircraft layout. File: Flyout/UserData/FlyoutMFD/editor-settings.json; .bak contains the previous version. Grid snap remains directly on Pages.
 
-## Display resolution and refresh rate
-
-In the same **Settings** tab, scroll down to **Performance settings (all aircraft)**. **Maximum display dimension (pixels)** sets the global display-image resolution limit (256, 512 or 768 pixels); **Maximum display updates per second** sets the global refresh-rate ceiling (2–30 Hz). These are separate from window and page-preview sizing.
-
-The requested **Display updates / second** rate is found under **Displays** and remains subject to the Settings ceiling. In public 0.4.1 and internal builds through 0.4.2-internal.3, that requested rate is shared by the aircraft's displays, even though the control appears with the selected display. See [Performance and memory](Performance#requested-rate-under-displays-and-the-global-ceiling) for the scope, examples and actual-rate limits.
-
-For the HUD's angular field of view, see [Adjusting HUD FoV](HUD#adjusting-hud-fov).
+[Display resolution and refresh rate](Performance#display-resolution-and-refresh-rate) are independent from editor window/page-preview size. The refresh field under Displays currently stores one aircraft-wide requested rate; the global Settings ceiling still applies.

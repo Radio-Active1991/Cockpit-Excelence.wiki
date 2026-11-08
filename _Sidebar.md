@@ -1,6 +1,7 @@
 # Cockpit Excelence
 
 - [Download](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/latest)
+- [What is new in 0.4.2](Release-0.4.2)
 - [Installation](Installation)
 - [Getting started](Home)
 - [Pages & editor](Pages-and-Editor)
@@ -29,4 +30,8 @@
 - [Scrolling lists](Scrolling)
 - [Warning tones & speakers](Warning-Tones)
 - [Number drums, slider & knurled knob](Drums-Slider-and-Potentiometer)
+- [Shifters and gearboxes](Shifters-and-Gearboxes)
+- [Engines and machinery](Engines-and-Machinery)
+- [Mod integration / SDK](Mod-Integration-and-SDK)
+- [Simple SDK examples](SDK-Examples)
 - [License and Source](License-and-Source)

@@ -7,3 +7,9 @@ Examples include IAS/TAS/ground speed, Mach, altitude, radar height, vertical sp
 Choose metric or imperial units in the top toolbar. Metric speeds can additionally use m/s or km/h. Switching units retains physical scale limits. Decimal places, range, title, units, label size and presentation depend on the widget.
 
 Fuel reserve/endurance estimates use current consumption and movement; they do not guarantee a later flight distance. Missing data may display as ---, which differs from a measured zero. A preview without valid flight data does not verify a working sensor connection.
+
+External mod content: the producing mod registers a stable ID such as my-mod/status. Select it or enter its key in the widget; configure Contain/Stretch/Cover and the stale timeout. 0 retains the last frame indefinitely. Missing, waiting and stale sources report recoverable status states. Normal MFD/UFC raster scheduling, power and freezing apply. External images are not projected onto a collimated HUD. The v1 API uses the existing CPU raster to GPU texture path, not a new GPU renderer. Modder documentation and a sample are in the separate source package.
+
+Internal0.4.2 adds stock electric motors, standalone stock rocket motors and Airframe Excelence rocket, bleed-air and hydraulic drives. They also appear in the engine list; enable the desired columns. Individual sources work on numeric, LED, mechanical counter, gauge and warning widgets. Gearboxes expose native zero-based gear index, total ratio, input/output RPM, clutch command and actual engagement. A native index is not an inferred human gear number. Missing/invalid readings remain unavailable rather than becoming zero. Airframe is optional and accessed through its already loaded public API.
+
+[Engine/motor/gearbox sources](Engines-and-Machinery) include native selected-gear and clutch values. For another mod's custom pictures or drawings, use [External mod content](Mod-Integration-and-SDK).

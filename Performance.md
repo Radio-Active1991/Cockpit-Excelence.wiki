@@ -19,7 +19,7 @@ These performance settings apply across aircraft and are saved automatically. Ec
 
 In the editor, open **Displays**, select a display on the left and find **Display updates / second** (**Anzeigeaktualisierungen / Sekunde**), below the radar-scale options. Set the requested rate between **2 and 30 Hz**, then **Save** the cockpit layout.
 
-**Scope in public 0.4.1 and internal 0.4.2 builds through internal.3:** although this field appears in the selected display's settings, it currently stores one shared rate for **all displays in that aircraft's cockpit layout**. It is not yet an independent per-display setting.
+**Scope in public 0.4.1 and 0.4.2:** although this field appears in the selected display's settings, it currently stores one shared rate for **all displays in that aircraft's cockpit layout**. It is not yet an independent per-display setting.
 
 The scheduled rate is capped by the lower of the aircraft's requested rate and the global Settings limit. For example:
 
@@ -43,3 +43,12 @@ Diagnostics write PERFORMANCE, PERFORMANCE CONTEXT, PERFORMANCE STAGES, PERFORMA
 Offline checks establish no guaranteed FPS gain, confirmed minimum hardware or complete removal of frame skipping. CPU raster work, texture upload, GPU cameras, simulation and other mods have different costs. Compare the same aircraft, view, settings and elapsed time with real frame-time measurements. Orphan displays are only removed after a grace period with confirmed stable hangar inventory; manual screens and configurations affected by flight damage remain preserved.
 
 The public release exposes no internal diagnostic/comparison switches and starts no detailed diagnostic files or additional Unity profiler recordings. Ordinary MelonLoader messages remain available.
+
+## External mod content
+
+The SDK provider chooses its canvas and publication rate; the host still obeys
+these display-resolution, refresh, work-budget, visibility and freeze settings.
+Publishing faster than a widget is drawn does not make the monitor refresh
+faster. Prefer updates on change, bounded rates and the source demand hint.
+The API uses CPU composition followed by GPU texture presentation. See
+[SDK integration](Mod-Integration-and-SDK) and [examples](SDK-Examples).
