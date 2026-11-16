@@ -1,6 +1,6 @@
 # Simple SDK examples
 
-These are complete producer classes from the matching 0.4.2 SDK ZIP. Add a
+These are complete producer classes from the matching 0.4.3 Source ZIP (Source/SDK). Add a
 reference to its FlyoutMFD.dll and call them from your own mod. Keep the
 provider instance alive: construct once on startup, call Tick from update,
 and Dispose on unload. The optional DisplayDemoMod shows the loader callbacks.

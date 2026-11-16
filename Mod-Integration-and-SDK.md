@@ -1,8 +1,8 @@
 # Mod integration and Display SDK v1
 
-Available in **Cockpit Excelence 0.4.2**. Download the matching
-[SDK ZIP](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.2/Cockpit-Excelence-0.4.2-SDK.zip).
-The SDK is optional for players; it is a toolkit for mod authors.
+Available in **Cockpit Excelence 0.4.3**. Download the matching
+[complete Source ZIP](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.3/Cockpit-Excelence-0.4.3-Source.zip).
+The SDK lives under **Source/SDK** in that ZIP and is optional for players. Build or reference the matching runtime DLL; do not load a second host copy. API v1 and the three simple examples remain compatible.
 
 ## For players: selecting a source
 
@@ -51,7 +51,7 @@ rectangle/ellipse take x,y,width,height. Text uses the widget's configured font.
 
 Start with [three simple working examples](SDK-Examples): static text and
 forms, a raw image with overlay, and a rate-limited changing value. The same
-classes are in the SDK ZIP and are compiled/run by its consumer check.
+classes are under Source/SDK in the complete Source ZIP and are compiled/run by its consumer check.
 
 From the extracted SDK root, with PowerShell 7 and the .NET 6 runtime:
 

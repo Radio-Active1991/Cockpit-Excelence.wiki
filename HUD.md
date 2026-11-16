@@ -29,3 +29,9 @@ Automatic radar altitude can appear below a threshold in metres as an additional
 In 0.4.1: Radar altitude multiplier scales radar height independently from normal altitude: X1, X10, X100 or X1000. For example,555ft becomes55 with the X10 FT label. Inherit preserves the previous altitude factor in older layouts. The explicit radar factor applies to the extra readout, replaced altitude number and altitude tape in radar mode. Each tape has Additional outward spacing (% HUD width), independent of the large numbers;0 preserves its previous position. Tapes moved beyond the physical HUD glass remain clipped. Pitch-ladder exclusions follow the displaced tapes. HUD vertical scale (deg) retains the selected field of view; an explicit12° is no longer automatically migrated to40°. Glass tilt remains separate.
 
 The pitch ladder is also excluded behind Mach (M), g (G), vertical speed, AP values, radar range and configured mode/weapon/status text. Exclusions follow actual text size, position and visibility. The ladder is interrupted locally while the readouts remain visible.
+
+## Defaults in0.4.3
+
+New HUD widgets/parts start at10degrees vertical FoV. Saved custom angles are
+preserved. **HUD vertical scale (deg)** remains under the selected HUD widget's
+options, independently of mounting/glass rotation. See the FoV steps above.

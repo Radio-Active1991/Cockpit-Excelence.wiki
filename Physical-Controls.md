@@ -27,3 +27,11 @@ H gate from internal.5: a low metal plate with slender rounded slot ends and sof
 Legends are painted directly on the metal plate. The closed backing display is hidden on this H model so the actual slots remain open. Panel/gate/label colors remain available under Displays, Pages or Appearance. New H configurations start grey; saved colors are not reset. Forward count, reverse left/right/top/bottom and hiding reverse remain supported. Compact slot hit areas also work with eight forward gears. Stem tilt is compensated so its centre intersects the selected slot; travel still uses the middle cross-channel. Current gear remains on a separately placed LED display. Ratchet, UFC coordinate functions and all other parts are unchanged. Native visuals and input still need an in-game check.
 
 See [H-pattern/ratchet setup](Shifters-and-Gearboxes) for native gearbox mappings, optional reverse, clutch interlocks and a separate gear indicator.
+
+## Slider, curved lever and trim wheel
+
+0.4.3 adds the arc lever and closed trim handwheel. Colors, optional lever
+grips, mirrored mounting, independent indicator/crank visibility, hideable
+numeric value and value-based green band are described in
+[the control guide](Drums-Slider-and-Potentiometer#arc-lever-and-trim-handwheel-043).
+These controls preserve the existing axis/system command and detent paths.

@@ -3,24 +3,22 @@
 Cockpit Excelence is **GPL-3.0**, as chosen by Radio-Active1991.
 [Read LICENSE](https://github.com/Radio-Active1991/Cockpit-Excelence/blob/main/LICENSE).
 
-Each release offers three separate downloads:
+Public0.4.3 offers exactly two attached downloads:
 
-| Archive | Intended use |
+| Archive | Contents |
 | --- | --- |
-| Cockpit-Excelence-0.4.2.zip | Game files, installation and license notices |
-| Cockpit-Excelence-0.4.2-Source.zip | Complete corresponding source, tests, owned model tools/assets and bilingual help |
-| Cockpit-Excelence-0.4.2-SDK.zip | Display API reference, three simple provider examples, project/build helpers and matching owned reference DLL |
+| Cockpit-Excelence-0.4.3.zip | Gamefiles, installation and license notices |
+| Cockpit-Excelence-0.4.3-Source.zip | Complete corresponding source, tests, original models/tools, all70parts, bilingual help and Source/SDK with three simple examples |
 
-The SDK is not the complete corresponding source; download Source.zip for
-that. The SDK reference DLL is not a second host to distribute with an
-integration. Use matching versions. This separation does not restrict GPL rights.
+SHA-256 hashes are written in the release description. No separate SDK ZIP or
+checksum/report attachment is published for0.4.3. Build or reference the matching
+installed host DLL for SDK development; never load a second copy. GitHub's
+automatic Source code zip/tar.gz links are repository snapshots; select the named
+complete **Cockpit-Excelence-0.4.3-Source.zip** asset for the full source.
 
 Source builds use your own compatible Flyout/MelonLoader metadata and .NET6
-tools. The independent SDK consumer uses .NET/system types and the owned
-host assembly only. No game/loader/Mi8 binaries or foreign reference photos
-are bundled. See [SDK setup](Mod-Integration-and-SDK) and its packaged README.
+tools. No game/loader/Mi8 binary, private log or foreign reference photo is bundled.
+See [SDK setup](Mod-Integration-and-SDK) and [simple examples](SDK-Examples).
 
 **AI acknowledgement:** Created by Radio-Active1991 with extensive coding,
-debugging, original-model and documentation assistance from OpenAI ChatGPT / Codex.
-
-Choose the named **Cockpit-Excelence-0.4.2-Source.zip** release asset. GitHub's automatic “Source code (zip/tar.gz)” links are repository snapshots; they do not replace the complete corresponding-source asset.
+debugging, original-model and documentation assistance from **OpenAI ChatGPT / Codex**.

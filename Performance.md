@@ -17,9 +17,9 @@ These performance settings apply across aircraft and are saved automatically. Ec
 
 ## Requested rate under Displays and the global ceiling
 
-In the editor, open **Displays**, select a display on the left and find **Display updates / second** (**Anzeigeaktualisierungen / Sekunde**), below the radar-scale options. Set the requested rate between **2 and 30 Hz**, then **Save** the cockpit layout.
+In the editor, open **Displays**, select a display on the left and find **Display updates / second** (**Anzeigeaktualisierungen / Sekunde**), below the radar-scale options. Set the requested rate between **2 and 30 Hz**, allow the automatic layout save or press **Save**.
 
-**Scope in public 0.4.1 and 0.4.2:** although this field appears in the selected display's settings, it currently stores one shared rate for **all displays in that aircraft's cockpit layout**. It is not yet an independent per-display setting.
+**Scope in public 0.4.1–0.4.3:** although this field appears in the selected display's settings, it currently stores one shared rate for **all displays in that aircraft's cockpit layout**. It is not yet an independent per-display setting.
 
 The scheduled rate is capped by the lower of the aircraft's requested rate and the global Settings limit. For example:
 
@@ -52,3 +52,19 @@ Publishing faster than a widget is drawn does not make the monitor refresh
 faster. Prefer updates on change, bounded rates and the source demand hint.
 The API uses CPU composition followed by GPU texture presentation. See
 [SDK integration](Mod-Integration-and-SDK) and [examples](SDK-Examples).
+
+## New control optimizations in0.4.3
+
+Slider images reuse displayed rounded values; trim indicators reuse their
+visible pointer row and optional value. Subpixel axis noise therefore avoids
+redundant raster drawing, image hashing and texture uploads. Motion/output
+values are not rounded. Hiding the entire wheel indicator stops its image work;
+hiding just the number leaves the pointer/scale active. Existing work budgets,
+external-view freezing and warning/input cadence still apply.
+
+Repeated slots with the same original material and color role share one owned
+clone within a control part. Separate parts remain isolated; native materials
+are preserved and restored. Control rotation is calculated once per pose change.
+Controlled tests compare the exact raster and presented bytes against uncached
+production painting and check material lifetime. These checks establish avoided
+operations, not a measured game FPS or GPU improvement.

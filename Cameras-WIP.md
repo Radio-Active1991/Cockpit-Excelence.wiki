@@ -21,3 +21,20 @@ Mi8Screen adds the preferred experimental borrowed-image path: configure a camer
 Exterior-view freezing copies the last borrowed image once into an owned snapshot capped at 512 pixels. Cockpit return releases only that copy. Global cameras off or Camera enabled off hides our image surface; Mi8 can continue rendering for other screens. Its camera is not disabled and its texture is not destroyed. The own EO path remains until the bridge passes an actual in-game trial. All camera features are explicitly WIP / experimental; controlled offline checks do not establish GPU output or in-game FPS.
 
 Since 0.4.2: Stock FLIR command offers left/right/up/down angular steps, GPS aiming and lock on/off/toggle. Bind an MFD button or trigger; one activation sends one command. GPS uses shared navigation/UFC coordinates or custom signed decimal degrees, with terrain height or ASL altitude. An explicitly selected missing pod reports an error. Native gimbal limits and speed remain in effect. No stock inputs are disabled and no persistent camera axis is imposed. This is independent of the WIP video feed; a designation command does not guarantee a camera image. Native motion and coordinates remain WIP until tested in flight.
+
+## Own EO filters and command zoom (0.4.3, WIP)
+
+Own OpticalPod/AircraftPart cameras offer **Camera image filter (WIP)**:
+None, BlackAndWhite or NightVision. NV uses green luminance enhancement;
+Gain (EV) and contrast are adjustable. It is not thermal simulation. Processing
+uses the own GPU camera color correction, without CPU readback or extra scene
+captures. Filters default off and do not alter borrowed Stock/Mi8 feeds.
+
+On an MFD button choose **Aircraft system control → EO cameras → Page/camera →
+Field of view (deg)**. Decrease by5 zooms in, Increase by5 zooms out; Set chooses
+one angle. Range5–100degrees. Knobs, switches and sliders can choose the same
+camera under Aircraft system output, with matching endpoints. Create a camera
+widget first. Leave its FOV axis empty for direct commands; axis zoom remains
+an alternative. Changes save in the layout. With frozen editor preview, close
+the editor or explicitly enable Live camera while editing to see changes.
+Camera imagery, filters and native target movement remain explicitly WIP.
