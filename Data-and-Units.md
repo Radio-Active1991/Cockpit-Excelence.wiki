@@ -2,6 +2,14 @@
 
 Numeric, bar, round and other widgets can use individual engines, tanks, magazines, systems and axes. Select the specific component and measurement in the source picker. Custom names help distinguish similar components.
 
+## Pressure and temperature
+
+For a pressure source in pascals, choose Pa, kPa, bar or psi as the display unit. For a temperature source in kelvin, choose K, °C or °F. For example, 100,000 Pa displays as 1 bar or 100 kPa, and 273.15 K displays as 0 °C or 32 °F.
+
+## Round gauges and bars
+
+Bar, arc and segmented gauges can fill away from a chosen zero point in either direction. Optional colour ranges mark portions of the scale. Round instruments also support minor ticks, a needle or triangular pointer, and a 360° multi-turn scale with a fixed pointer or a rotating needle.
+
 Examples include IAS/TAS/ground speed, Mach, altitude, radar height, vertical speed, heading, pitch/bank, g, angle of attack, RPM, temperature, thrust, consumption, fuel, ammunition, navigation and warning states. Availability depends on the aircraft and the data Flyout exposes.
 
 Choose metric or imperial units in the top toolbar. Metric speeds can additionally use m/s or km/h. Switching units retains physical scale limits. Decimal places, range, title, units, label size and presentation depend on the widget.

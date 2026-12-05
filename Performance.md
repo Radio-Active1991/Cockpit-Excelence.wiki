@@ -2,6 +2,14 @@
 
 Read only required axis values and Reuse unchanged hardware display images default on and are saved. Axis demand follows active pages, F-35 halves, controls and warnings, and updates after layout, page or editor changes. Shared values are read once per game frame; our own control writes invalidate their cache. Other engine, fuel and sensor data is not yet fully demand-driven. Unchanged simple control/LED images can skip repainting.
 
+## GPU Render
+
+Open **Settings → Performance settings (all aircraft)** and tick **GPU Render**. In German, open **Einstellungen → Leistungseinstellungen (alle Flugzeuge)**. Close the editor to see the result in the flight cockpit.
+
+The standard renderer is active when Flyout starts. Turning on GPU Render lets compatible MFDs and round instruments reuse parts of their images on the graphics card. The editor preview and unsupported displays use the standard renderer. You can turn the option off during flight. The setting lasts until you quit Flyout.
+
+For a visual comparison, use the same aircraft, page and cockpit view and change only this checkbox. Display resolution and refresh limits still apply.
+
 ## Display resolution and refresh rate
 
 Open the cockpit editor, select **Settings** (**Einstellungen**) at the top, then scroll down to **Performance settings (all aircraft)** (**Leistungseinstellungen (alle Flugzeuge)**).
@@ -13,7 +21,7 @@ Open the cockpit editor, select **Settings** (**Einstellungen**) at the top, the
 | **Maximum displays painted per game frame** | Distributes drawing work across game frames; choose **1–4** displays per frame. |
 | **Display work budget (ms, checked between displays)** | Limits how much display work is started in one game frame. A budget cannot interrupt an already-running native request or raster draw. |
 
-These performance settings apply across aircraft and are saved automatically. Economy, Balanced and Custom profiles group these options. Lower resolution reduces image detail and drawing/upload work; a lower refresh rate makes the displayed values update less frequently. Display-image resolution is separate from the editor window or page-preview size.
+These resolution and refresh settings apply across aircraft and are saved automatically. Economy, Balanced and Custom profiles group these options. Lower resolution reduces image detail and drawing/upload work; a lower refresh rate makes the displayed values update less frequently. Display-image resolution is separate from the editor window or page-preview size.
 
 ## Requested rate under Displays and the global ceiling
 

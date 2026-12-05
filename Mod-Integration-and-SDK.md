@@ -1,7 +1,7 @@
 # Mod integration and Display SDK v1
 
-Available in **Cockpit Excelence 0.4.3**. Download the matching
-[complete Source ZIP](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.3/Cockpit-Excelence-0.4.3-Source.zip).
+Available in **Cockpit Excelence 0.4.4**. Download the matching
+[complete Source ZIP](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.4/Cockpit-Excelence-0.4.4-Source.zip).
 The SDK lives under **Source/SDK** in that ZIP and is optional for players. Build or reference the matching runtime DLL; do not load a second host copy. API v1 and the three simple examples remain compatible.
 
 ## For players: selecting a source
@@ -98,3 +98,9 @@ Cameras/FLIR/native GPS positioning remain explicitly WIP.
 
 GPL-3.0. Created with OpenAI ChatGPT / Codex assistance. See
 [License and corresponding source](License-and-Source).
+
+## Plugin settings and MFD buttons
+
+A provider can expose checkboxes, dropdowns, text and number fields. Once it registers fields, the cockpit editor shows a **Plugins** tab. Select the provider and edit the settings for the current aircraft.
+
+The SDK demo provides a working example. Under **Plugins → Navigation display**, edit **Title** or **Show title**. Then assign **Plugin Button → Example navigation status / Switch heading units** to an MFD bezel key. In test mode or in flight, pressing that key switches between degrees and radians. Widgets using this provider on the same aircraft see the change.

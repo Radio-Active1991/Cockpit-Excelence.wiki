@@ -1,7 +1,8 @@
 # Cockpit Excelence
 
 - [Download](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/latest)
-- [What is new in0.4.3](Release-0.4.3)
+- [What’s new in 0.4.4](Release-0.4.4)
+- [Release 0.4.3](Release-0.4.3)
 - [Previous release0.4.2](Release-0.4.2)
 - [Installation](Installation)
 - [Getting started](Home)

@@ -11,3 +11,5 @@ Settings at the top of the editor applies to all aircraft. Part/widget appearanc
 Restore default editor settings resets these preferences, not the aircraft layout. File: Flyout/UserData/FlyoutMFD/editor-settings.json; .bak contains the previous version. Grid snap remains directly on Pages.
 
 [Display resolution and refresh rate](Performance#display-resolution-and-refresh-rate) are independent from editor window/page-preview size. The refresh field under Displays currently stores one aircraft-wide requested rate; the global Settings ceiling still applies.
+
+**GPU Render** is under **Performance settings (all aircraft)**. It applies for the current game session. See [GPU Render](Performance#gpu-render). **Clean up unused pages** opens the [review for the current aircraft](Pages-and-Editor#clean-up-unused-pages).

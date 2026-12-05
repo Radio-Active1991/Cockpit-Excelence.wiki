@@ -11,3 +11,9 @@ Undo/Redo covers cockpit-editor layout edits; it does not reverse aircraft comma
 Displays contains allowed/blocked pages, fixed pages, brightness, radar scale, hardware and knob bindings. Appearance contains display colors and title/button fonts. Housing options are under Displays → PART APPEARANCE. Settings contains global editor preferences.
 
 See [Performance](Performance) for image resolution and refresh limits, [HUD](HUD#adjusting-hud-fov) for angular scale, and [External mod content](Mod-Integration-and-SDK#for-players-selecting-a-source) for SDK-supplied pages.
+
+## Clean up unused pages
+
+After deleting parts, open **Pages → Clean up unused pages** for that aircraft. The same button is available under **Settings**. Review the page names, then select **Remove listed pages**. **Undo** restores the whole batch.
+
+By default, the list covers unused pages generated for parts such as UFCs, HUDs and switches. Custom pages and generated pages still available by cycling have separate opt-in checkboxes. Pages used by a page-selector axis keep their positions. New switches and warning panels can share a page while keeping their own labels, outputs and warning cells. Existing model-specific pages continue to work.

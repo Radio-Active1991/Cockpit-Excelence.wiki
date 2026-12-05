@@ -1,6 +1,6 @@
 # Simple SDK examples
 
-These are complete producer classes from the matching 0.4.3 Source ZIP (Source/SDK). Add a
+These are complete producer classes from the matching 0.4.4 Source ZIP (Source/SDK). Add a
 reference to its FlyoutMFD.dll and call them from your own mod. Keep the
 provider instance alive: construct once on startup, call Tick from update,
 and Dispose on unload. The optional DisplayDemoMod shows the loader callbacks.
@@ -149,3 +149,5 @@ bounded rate. Always dispose your own source when the mod unloads.
 
 [Integration, editor setup and limits](Mod-Integration-and-SDK) ·
 [Performance settings](Performance) · [License](License-and-Source)
+
+For an interactive example using a bezel key and per-aircraft settings, see [Plugin settings and MFD buttons](Mod-Integration-and-SDK#plugin-settings-and-mfd-buttons).
